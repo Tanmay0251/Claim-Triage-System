@@ -1,0 +1,45 @@
+HealthGuard Insurance Company
+Medical Necessity Criteria
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-MEDICAL_NECESSITY_GUIDELINES-2024
+
+======================================================================
+
+**Medical Necessity Guidelines Following CMS Standards**
+
+**Definition of Medical Necessity**
+Medical necessity is defined by services that adhere to all the following criteria:
+
+1. **Appropriateness**: The service or procedure is suitable for the patient's symptoms, diagnosis, or treatment plan.
+2. **Purpose**: The service is rendered explicitly for the diagnosis or direct care and treatment of the patient.
+3. **Standards of Practice**: The service aligns with the prevailing standards of good medical practice.
+4. **Non-Convenience**: The service is not rendered primarily for the convenience of the patient or the healthcare provider.
+5. **Appropriate Level**: The service provided is the most appropriate supply or level of service as per the regulations in 42 CFR 405.500.
+
+**Imaging Necessity Criteria**
+
+For MRI/CT authorization, the following criteria must be met:
+
+- **Conservative Treatment Trial**: A documented trial of conservative treatment, including physical therapy and/or pharmacological intervention, lasting a minimum of six weeks. Exceptions to this requirement include:
+  * Acute trauma with suspected fracture or hemorrhage.
+  * Presence of progressive neurological deficits, often referred to as "red flags."
+  * Suspicion of malignancy based on clinical examination or history.
+  * Complications following a surgical procedure.
+
+- **Documentation Requirements**: To substantiate the necessity of MRI/CT imaging, the following documentation must be provided:
+  * Detailed clinical notes from the referring healthcare provider, specifying the need for imaging.
+  * Comprehensive records outlining previous treatment attempts, including dates of treatment, specific interventions, and patient outcomes.
+  * Relevant ICD-10 diagnosis codes that accurately represent the patient's current condition.
+  * A clear medical necessity statement, articulating the clinical rationale for the imaging study.
+
+These guidelines ensure that imaging services are used judiciously and are aligned with CMS standards, promoting optimal patient outcomes while maintaining responsible resource utilization.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

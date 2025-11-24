@@ -1,0 +1,62 @@
+HealthGuard Insurance Company
+Durable Medical Equipment (DME) Coverage
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-DURABLE_MEDICAL_EQUIPMENT-2024
+
+======================================================================
+
+**DME COVERAGE POLICY**
+
+**SECTION 1 - DEFINITION & COVERAGE CRITERIA**
+
+In accordance with 42 CFR 414.202, Durable Medical Equipment (DME) must meet all of the following criteria to qualify for coverage:
+
+1. **Durability**: The equipment must be able to withstand repeated use.
+2. **Medical Purpose**: It should be primarily and customarily used for a medical purpose.
+3. **Non-Utility in Absence of Illness/Injury**: The equipment is generally not useful to a person in the absence of an illness or injury.
+4. **Home Appropriateness**: The equipment must be appropriate for use in the home setting.
+
+**SECTION 2 - COVERED DME ITEMS**
+
+The following DME items are covered when the outlined criteria and documentation are provided:
+
+- **Wheelchairs (Manual/Power)**: HCPCS codes K0001-K0898. Coverage requires a mobility assessment conducted by a qualified healthcare professional.
+  
+- **Hospital Beds**: HCPCS codes E0250-E0310. Must be accompanied by documentation of medical necessity from a licensed healthcare provider.
+
+- **Oxygen Equipment**: HCPCS codes E0424-E0449. Requires a physician's order and qualifying test results demonstrating medical necessity.
+
+- **CPAP/BiPAP Devices**: HCPCS codes E0601, E0470-E0471. Coverage is contingent upon a sleep study with results showing an Apnea-Hypopnea Index (AHI) of ≥ 15 events per hour, or an AHI of 5-14 events per hour with documented symptoms such as excessive daytime sleepiness or impaired cognition.
+
+- **Walkers, Canes, Crutches**: HCPCS codes E0100-E0118, E0130-E0149. These items are covered with a valid prescription from a licensed healthcare provider.
+
+**SECTION 3 - PRIOR AUTHORIZATION REQUIREMENTS**
+
+Certain DME items require prior authorization to ensure coverage. This includes:
+
+- **Power Wheelchairs**: HCPCS codes K0823-K0898.
+- **Custom Orthotics**: Specific HCPCS codes as applicable.
+
+The following documentation is required for prior authorization:
+
+1. **Face-to-Face Evaluation**: A comprehensive evaluation conducted by the treating physician.
+2. **Detailed Written Order**: Must specify the medical necessity of the DME item.
+3. **Supporting Documentation**: This includes a mobility assessment and, if applicable, a home assessment to confirm appropriateness of equipment use in the patient’s home environment.
+
+**SECTION 4 - RENTAL VS PURCHASE**
+
+- **Continuous Rental**: DME items are typically rented, with the first 13 months of payments applied toward the cost. During this period, the supplier retains ownership of the equipment.
+- **Purchase Option**: After 13 months of rental payments, ownership of the DME item transfers to the beneficiary.
+- **Maintenance and Service**: Ongoing maintenance and service for the equipment are covered in accordance with the CMS fee schedule.
+
+This policy is designed to adhere to CMS DME MAC guidelines and ensure beneficiaries receive medically necessary equipment that meets federal and regulatory standards.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

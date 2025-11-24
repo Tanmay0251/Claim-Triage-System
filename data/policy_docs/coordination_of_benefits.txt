@@ -1,0 +1,52 @@
+HealthGuard Insurance Company
+Coordination of Benefits (COB) Policy
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-COORDINATION_OF_BENEFITS-2024
+
+======================================================================
+
+**Comprehensive Coordination of Benefits (COB) Policy**
+
+**SECTION 1 - PRIMARY VS SECONDARY COVERAGE**
+
+Coordination of Benefits (COB) is a process that determines the order in which multiple insurance plans will pay claims. When a member is covered by more than one insurance policy, the following rules, aligned with the National Association of Insurance Commissioners (NAIC) Model Regulation, will apply:
+
+1. **Birthday Rule**: For dependent children covered under both parents' plans, the plan of the parent whose birthday falls earlier in the calendar year becomes the primary coverage. If both parents have the same birthday, the plan that has been in effect the longest is considered primary.
+
+2. **Active vs. Retired**: Coverage through active employment is considered primary over retiree or COBRA coverage. If a member is employed and also covered as a retiree or dependent under another plan, the active employment plan will be the primary payer.
+
+3. **Medicare Coordination**: For members aged 65 and older, the coordination of benefits with Medicare is governed by Medicare Secondary Payer rules (42 CFR 411). Generally, if an individual is covered by an employer's group health plan and Medicare, the employer plan is primary if the employer has 20 or more employees. For employers with fewer than 20 employees, Medicare is typically the primary payer.
+
+**SECTION 2 - CLAIM FILING WITH MULTIPLE PAYERS**
+
+When submitting claims under multiple insurance plans, the following steps must be followed to ensure proper coordination and payment:
+
+1. **Primary Payer Filing**: Always submit the claim to the primary insurance payer first. Once the claim is processed, obtain an Explanation of Benefits (EOB) from the primary payer, detailing the payment or denial of the claim.
+
+2. **Secondary Payer Submission**: After receiving the primary EOB, submit a claim to the secondary insurance payer. Attach the primary EOB to the claim submission as supporting documentation.
+
+3. **Timely Filing Requirements**: Claims must be submitted to the secondary payer within 180 days from the date of the EOB issued by the primary payer. This extended deadline ensures ample time for processing and submission.
+
+**SECTION 3 - COB DENIALS**
+
+In cases where a claim is denied with the reason code CO-22, indicating potential coverage by another payer, the following documentation is required to resolve the denial:
+
+1. **Evidence of Primary Payer Adjudication**: Provide the EOB from the primary payer showing that the claim has been processed, along with any payment details or denial reasons.
+
+2. **Statement of No Coverage**: If the primary payer does not cover the service, submit a statement or letter from the primary payer confirming the lack of coverage.
+
+3. **Coordination of Benefits Questionnaire**: Complete a coordination of benefits questionnaire if requested by the secondary payer to clarify coverage details and ensure accurate adjudication of the claim.
+
+**References**: This policy is based on the guidelines outlined in the NAIC Model Regulation for Coordination of Benefits and Medicare Secondary Payer rules (42 CFR 411). For further details on these regulations, refer to the official NAIC and Medicare documentation. 
+
+**Note**: This policy is intended to provide guidance for the coordination of benefits process and may be subject to updates based on regulatory changes or organizational policies. Members are encouraged to contact their insurance providers for specific questions regarding their coverage.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

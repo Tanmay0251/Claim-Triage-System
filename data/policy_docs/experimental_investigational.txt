@@ -1,0 +1,70 @@
+HealthGuard Insurance Company
+Experimental and Investigational Treatment Exclusions
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-EXPERIMENTAL_INVESTIGATIONAL-2024
+
+======================================================================
+
+**Policy on Experimental/Investigational Exclusions**
+
+---
+
+**SECTION 1 - DEFINITION OF EXPERIMENTAL/INVESTIGATIONAL:**
+
+A treatment is considered experimental or investigational if any of the following criteria are met:
+
+1. The treatment has not been approved by the U.S. Food and Drug Administration (FDA) for the specific indication being treated.
+2. The treatment is not recognized as safe and effective in peer-reviewed medical literature.
+3. The treatment is the subject of an ongoing Phase I, II, or III clinical trial.
+4. The treatment is not supported by established medical guidelines, such as those from the National Comprehensive Cancer Network (NCCN), American Cancer Society (ACS), or American Heart Association (AHA).
+
+**SECTION 2 - EVIDENCE REVIEW CRITERIA:**
+
+A treatment is considered proven or established if it meets all of the following criteria:
+
+1. The treatment has received FDA approval for the specific indication.
+2. The treatment is included in at least two major clinical guidelines or compendia, such as the NCCN Compendium.
+3. There are published results in peer-reviewed literature demonstrating the treatment's efficacy for the specific condition.
+
+**SECTION 3 - CLINICAL TRIAL COVERAGE:**
+
+According to Medicare National Coverage Determination (NCD) 310.1, routine costs associated with qualifying clinical trials are covered. These include:
+
+- Trials funded by recognized bodies such as the National Institutes of Health (NIH), Centers for Disease Control and Prevention (CDC), Agency for Healthcare Research and Quality (AHRQ), Centers for Medicare & Medicaid Services (CMS), Department of Defense (DOD), and Veterans Affairs (VA).
+- Trials that have been reviewed and approved by an Institutional Review Board (IRB).
+- Trials conducted with therapeutic intent, not solely for data collection purposes.
+
+Covered costs include routine patient care costs such as laboratory tests, imaging, and hospital stays. However, the investigational drug or device itself and services provided solely for research purposes are excluded from coverage.
+
+**SECTION 4 - APPEALS FOR OFF-LABEL USE:**
+
+Off-label drug use may be covered under the following conditions:
+
+1. The off-label use is included in CMS-approved compendia, such as the NCCN Drugs & Biologics Compendium, American Hospital Formulary Service Drug Information (AHFS-DI), or Micromedex DrugDex.
+2. The drug in question is FDA-approved for other indications, though not for the specific off-label use.
+3. The off-label use is supported by substantial clinical evidence demonstrating its efficacy and safety.
+
+**SECTION 5 - COSMETIC EXCLUSION:**
+
+Services performed primarily for cosmetic purposes are generally excluded from coverage, with the following exceptions:
+
+1. Reconstructive surgery following a mastectomy, as mandated by the Women's Health and Cancer Rights Act.
+2. Surgical repair of traumatic injuries.
+3. Correction of congenital defects that result in functional impairment.
+
+**References:**
+
+- Medicare NCD 310.1
+- NCCN Compendium Listings
+
+This policy ensures that treatments covered are evidence-based, while allowing for flexibility in cases where robust clinical evidence supports off-label uses.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

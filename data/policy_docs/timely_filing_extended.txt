@@ -1,0 +1,118 @@
+HealthGuard Insurance Company
+Comprehensive Timely Filing and Extensions Policy
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-TIMELY_FILING_EXTENDED-2024
+
+======================================================================
+
+**Timely Filing Policy**
+
+This policy outlines the deadlines and procedures for submitting claims, corrected claims, and appeals to ensure compliance with timely filing requirements. It also provides guidance on extended filing periods, good cause exceptions, and best practices for claim submission.
+
+---
+
+**SECTION 1 - STANDARD FILING DEADLINES**
+
+1. **Initial Claim Submission:**
+   - Claims must be submitted within 180 calendar days from the date of service.
+
+2. **Corrected Claims:**
+   - Submit corrected claims within 60 days from the initial denial or Explanation of Benefits (EOB) receipt.
+
+3. **Appeal Filing:**
+   - First-level appeals must be filed within 60 days from the denial notice.
+
+4. **Second Level Appeal:**
+   - Submit second-level appeals within 30 days from the first-level appeal denial.
+
+---
+
+**SECTION 2 - EXTENDED FILING PERIODS**
+
+Filing deadlines can be extended to 365 days under the following circumstances:
+
+1. **Coordination of Benefits:**
+   - When awaiting the primary payer’s EOB, the filing deadline may be extended.
+
+2. **Retroactive Medicaid/Medicare Eligibility:**
+   - Claims related to retroactive eligibility determinations qualify for extended filing.
+
+3. **Provider Credentialing:**
+   - If credentialing was pending at the time of service, an extension applies.
+
+4. **Declared Disaster/Emergency:**
+   - Services rendered during an official disaster or emergency are eligible for extended deadlines.
+
+---
+
+**SECTION 3 - GOOD CAUSE EXCEPTIONS**
+
+Late filings will be considered if accompanied by documentation demonstrating good cause, including:
+
+1. **Delayed Medical Records:**
+   - Inability to obtain necessary medical records from another facility.
+
+2. **Insurance Verification Errors:**
+   - Errors such as issuance of incorrect ID cards by the plan.
+
+3. **Provider/Billing Personnel Issues:**
+   - Death or incapacity affecting the responsible provider or billing staff.
+
+4. **Natural Disasters:**
+   - Impact from events such as fire, flood, or other natural disasters.
+
+5. **System Downtime:**
+   - Plan system outages that inhibit electronic submission.
+
+---
+
+**SECTION 4 - TIMELY FILING DENIALS**
+
+For claims denied under CO-29 "The time limit for filing has expired," appeals should include:
+
+1. **Proof of Timely Filing:**
+   - Provide EDI transmission reports or certified mail receipts.
+
+2. **Evidence of Good Cause:**
+   - Submit documentation supporting the reason for delay.
+
+3. **Filing Attempts:**
+   - Include records of attempts to file within the original deadline.
+
+---
+
+**SECTION 5 - CLAIM SUBMISSION BEST PRACTICES**
+
+1. **Electronic Claims:**
+   - Aim to submit within 90 days for expedited processing.
+
+2. **Paper Claims:**
+   - Allow 14-21 days for mail delivery and processing.
+
+3. **Tracking:**
+   - Maintain confirmation numbers for all submissions to track and verify receipt.
+
+4. **Appealing Denials:**
+   - Ensure appeals for timely filing denials are submitted within 60 days.
+
+---
+
+**State-Specific Variations**
+
+- **California:**
+  - Filing period is 12 months from the date of service.
+
+- **New York:**
+  - Filing period is 180 days from the date of service.
+
+This policy is designed to provide clear guidelines while accommodating specific scenarios that may necessitate extended filing periods or exceptions. Adhering to these guidelines will facilitate timely processing and minimize claim denials related to filing deadlines.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

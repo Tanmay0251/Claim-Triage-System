@@ -1,0 +1,41 @@
+HealthGuard Insurance Company
+Prior Authorization Policy
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-PRIOR_AUTHORIZATION_POLICY-2024
+
+======================================================================
+
+**PRIOR AUTHORIZATION POLICY DOCUMENT**
+
+**SECTION 4.2.1 - EMERGENCY SERVICES EXCEPTION:**
+
+Pursuant to federal regulations under 42 CFR 489.24 (Emergency Medical Treatment and Labor Act, EMTALA), the requirement for prior authorization is hereby waived for emergency services rendered within a 24-hour period following an admission to the emergency department. An emergency is delineated as a medical condition manifesting itself by acute symptoms of sufficient severity (including severe pain) such that the absence of immediate medical attention could reasonably be expected to result in placing the health of the individual in serious jeopardy, serious impairment to bodily functions, or serious dysfunction of any bodily organ or part.
+
+**SECTION 5.3 - SERVICES REQUIRING PRIOR AUTHORIZATION:**
+
+In adherence to our commitment to ensure the appropriate utilization of healthcare resources, certain services necessitate prior authorization unless they qualify for exemption under emergency provisions. The services requiring prior authorization include, but are not limited to:
+
+- Advanced imaging modalities, specifically Magnetic Resonance Imaging (MRI), Computed Tomography (CT), and Positron Emission Tomography (PET) scans, referenced under Current Procedural Terminology (CPT) codes 70000-79999.
+- Surgical interventions exceeding the financial threshold of $5,000, corresponding to CPT codes 10000-69999.
+- Initial consultations with specialized healthcare providers who have not previously treated the patient.
+- Acquisition of durable medical equipment with a purchase price exceeding $1,000.
+
+**SECTION 6.1 - AUTHORIZATION TIMELINES:**
+
+To facilitate timely access to necessary healthcare services while maintaining adherence to clinical guidelines, the following timelines are established for prior authorization requests:
+
+- **Standard Requests:** A determination shall be rendered within 15 business days following the receipt of a complete submission of the prior authorization request.
+- **Urgent Requests:** In circumstances where the standard time frame could endanger the life or health of the individual, an expedited review shall be conducted, with a decision provided within 72 hours of request receipt.
+- **Retrospective Authorization:** Providers may submit a request for retrospective authorization within 30 days following the service date, contingent upon the provision of comprehensive documentation substantiating the medical necessity and circumstances of the service.
+
+This policy document is crafted to align with the principles embodied in the Medicare manuals, ensuring a balance between regulatory compliance, patient safety, and the efficient allocation of healthcare resources.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

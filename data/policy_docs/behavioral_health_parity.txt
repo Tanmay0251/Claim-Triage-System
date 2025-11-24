@@ -1,0 +1,52 @@
+HealthGuard Insurance Company
+Behavioral Health and Mental Health Parity Policy
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-BEHAVIORAL_HEALTH_PARITY-2024
+
+======================================================================
+
+**MENTAL HEALTH PARITY POLICY**
+
+**SECTION 1 - PARITY REQUIREMENTS:**
+In compliance with the Mental Health Parity and Addiction Equity Act (MHPAEA) and the Affordable Care Act (ACA), this policy ensures that mental health and substance use disorder benefits are on par with medical/surgical benefits provided by the plan. This includes:
+
+- **Treatment Limitations:** Any treatment limitations, such as visit or day limits, must be no more restrictive for mental health and substance use disorder services than those applied to medical/surgical services.
+- **Financial Requirements:** Deductibles, copayments, coinsurance, and other financial requirements for mental health and substance use disorder services must be equivalent to, or less restrictive than, those applicable to medical/surgical services.
+- **Network Access Standards:** Standards for network access to mental health and substance use disorder services must be comparable to those for medical/surgical services, ensuring similar availability and accessibility.
+
+**SECTION 2 - COVERED BEHAVIORAL HEALTH SERVICES:**
+The following behavioral health services are covered under this policy:
+
+- **Outpatient Therapy:** Includes individual, group, and family therapy sessions (CPT codes 90832-90899).
+- **Intensive Outpatient Programs (IOP):** A minimum of 9 hours per week of structured programming.
+- **Partial Hospitalization Programs (PHP):** A minimum of 20 hours per week of structured programming.
+- **Inpatient Psychiatric Hospitalization:** Coverage for acute psychiatric crises requiring hospitalization.
+- **Medication Management:** Psychiatrist visits for the management of psychotropic medications.
+- **Substance Use Disorder Treatment:** Includes detoxification, residential treatment, and outpatient counseling services.
+
+**SECTION 3 - PRIOR AUTHORIZATION:**
+Certain services require prior authorization to ensure appropriate care levels:
+
+- **Intensive Outpatient Programs (IOP), Partial Hospitalization Programs (PHP), and Residential Treatment:** Require a clinical assessment demonstrating the need for the specified level of care, based on the American Society of Addiction Medicine (ASAM) criteria.
+- **Treatment Plans:** Must include measurable goals and objectives.
+- **Continued Stay Reviews:** Conducted every 7-14 days to evaluate the necessity of ongoing treatment at the current level of care.
+
+**SECTION 4 - PARITY COMPLIANCE:**
+The policy adheres to parity compliance for non-quantitative treatment limitations (NQTLs):
+
+- **Provider Network Adequacy:** Ensures an adequate number of providers for mental health and substance use disorder services, comparable to medical/surgical services.
+- **Reimbursement Rates:** Rates for mental health and substance use disorder services must be on par with those for medical/surgical services.
+- **Geographic Access:** Ensures that outpatient mental health and substance use disorder services are accessible within a 30-minute drive time for members.
+
+**COMPLIANCE WITH MHPAEA AND ACA:**
+This policy is fully compliant with the Mental Health Parity and Addiction Equity Act (MHPAEA) and the Affordable Care Act (ACA), ensuring that members receive equitable and fair access to necessary mental health and substance use disorder services, without arbitrary or unjustified limitations or disparities in coverage.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

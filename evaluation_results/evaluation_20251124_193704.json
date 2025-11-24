@@ -1,0 +1,553 @@
+{
+  "results": [
+    {
+      "file": "appeal_005_network_status_error.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": false,
+      "confidence": 0.9,
+      "reasoning_summary": "The claim denial is valid due to non-covered charges related to out-of-network provider status, and an appeal is not recommended.",
+      "claim_number": "CLM-2024-105",
+      "denial_reason": "Non-covered charge(s)",
+      "processing_time_ms": 5334.957
+    },
+    {
+      "file": "appeal_003_coding_error_fixable.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.85,
+      "reasoning_summary": "Appeal the denial by resubmitting a corrected claim with the appropriate modifier.",
+      "claim_number": "CLM-2024-103",
+      "denial_reason": "The procedure code is inconsistent with the modifier used",
+      "processing_time_ms": 6856.413
+    },
+    {
+      "file": "appeal_007_timely_filing_good_cause.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.92,
+      "reasoning_summary": "Appeal the denial as the claim qualifies for an extended filing deadline due to coordination of benefits.",
+      "claim_number": "CLM-2024-107",
+      "denial_reason": "Filed 195 days after service (15 days past deadline). Good cause: Delayed receipt of primary payer EOB (received day 170). Timely filing exception applies per policy Section 2.",
+      "processing_time_ms": 10431.278
+    },
+    {
+      "file": "appeal_edge_003_multiple_codes.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.85,
+      "reasoning_summary": "Appeal the denial by correcting the modifier error and resubmitting the claim within the allowed timeframe.",
+      "claim_number": "CLM-2024-113",
+      "denial_reason": "The procedure code is inconsistent with the modifier used",
+      "processing_time_ms": 8237.931
+    },
+    {
+      "file": "appeal_002_missing_documentation.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "Resubmit the claim with the necessary information as a corrected claim within the allowed timeframe.",
+      "claim_number": "CLM-2024-102",
+      "denial_reason": "Claim/service lacks information which is needed for adjudication",
+      "processing_time_ms": 8901.611
+    },
+    {
+      "file": "appeal_edge_002_bilingual.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.85,
+      "reasoning_summary": "Appeal the denial by submitting the required documentation for retrospective authorization within the allowable timeframe.",
+      "claim_number": "CLM-2024-112",
+      "denial_reason": "Precertification/authorization/notification absent",
+      "processing_time_ms": 4966.562
+    },
+    {
+      "file": "appeal_010_insufficient_doc_available.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "Appeal the denial by resubmitting the claim with the required information as per Policy 1.",
+      "claim_number": "CLM-2024-110",
+      "denial_reason": "Claim/service lacks information which is needed for adjudication",
+      "processing_time_ms": 13647.458999999999
+    },
+    {
+      "file": "appeal_004_emergency_no_preauth.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.85,
+      "reasoning_summary": "Appeal the denial by submitting retrospective authorization documentation within the allowed timeframe.",
+      "claim_number": "CLM-2024-104",
+      "denial_reason": "Precertification/authorization/notification absent",
+      "processing_time_ms": 8969.827000000001
+    },
+    {
+      "file": "appeal_edge_001_poor_scan.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": false,
+      "confidence": 0.88,
+      "reasoning_summary": "The denial should not be appealed as the service does not meet the medical necessity criteria outlined in the relevant policy.",
+      "claim_number": "CLM-2024-111",
+      "denial_reason": "These are non-covered services because this is not deemed a 'medical necessity'",
+      "processing_time_ms": 9612.41
+    },
+    {
+      "file": "appeal_edge_004_handwritten_notes.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.88,
+      "reasoning_summary": "Appeal by resubmitting the claim with the necessary information as allowed by policy.",
+      "claim_number": "CLM-2024-114",
+      "denial_reason": "Claim/service lacks information which is needed for adjudication",
+      "processing_time_ms": 9669.285
+    },
+    {
+      "file": "appeal_009_level_of_care_downgrade.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.88,
+      "reasoning_summary": "Appeal the claim by correcting the modifier to match the procedure code and resubmit as a corrected claim.",
+      "claim_number": "CLM-2024-109",
+      "denial_reason": "The procedure code is inconsistent with the modifier used",
+      "processing_time_ms": 6485.402
+    },
+    {
+      "file": "appeal_008_system_duplicate_error.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": false,
+      "confidence": 0.95,
+      "reasoning_summary": "The denial is valid per policy as a duplicate claim; no appeal should be pursued.",
+      "claim_number": "CLM-2024-108",
+      "denial_reason": "Duplicate claim/service",
+      "processing_time_ms": 7034.049000000001
+    },
+    {
+      "file": "appeal_edge_005_complex_formatting.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": false,
+      "confidence": 0.88,
+      "reasoning_summary": "The claim denial should not be appealed as it aligns with the policy definition of medical necessity.",
+      "claim_number": "CLM-2024-115",
+      "denial_reason": "These are non-covered services because this is not deemed a 'medical necessity'",
+      "processing_time_ms": 8787.411
+    },
+    {
+      "file": "appeal_001_medical_necessity.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": false,
+      "confidence": 0.88,
+      "reasoning_summary": "The claim denial should not be appealed as it aligns with the policy's definition of non-covered services due to lack of medical necessity.",
+      "claim_number": "CLM-2024-101",
+      "denial_reason": "These are non-covered services because this is not deemed a 'medical necessity'",
+      "processing_time_ms": 7442.078
+    },
+    {
+      "file": "appeal_006_cob_primary_paid.pdf",
+      "expected_outcome": "APPEAL",
+      "actual_outcome": "APPEAL",
+      "is_correct": true,
+      "confidence": 0.88,
+      "reasoning_summary": "Appeal the claim denial by providing the necessary coordination of benefits documentation as outlined in the policies.",
+      "claim_number": "CLM-2024-106",
+      "denial_reason": "This care may be covered by another payer per coordination of benefits",
+      "processing_time_ms": 11655.82
+    },
+    {
+      "file": "no_005_patient_copay_responsibility.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.92,
+      "reasoning_summary": "The claim denial due to deductible responsibility is valid; no appeal is warranted.",
+      "claim_number": "CLM-2024-205",
+      "denial_reason": "Deductible amount",
+      "processing_time_ms": 6365.275
+    },
+    {
+      "file": "no_001_true_duplicate_paid.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.95,
+      "reasoning_summary": "The denial should not be appealed as it is valid under the duplicate claim policy criteria.",
+      "claim_number": "CLM-2024-201",
+      "denial_reason": "Duplicate claim/service",
+      "processing_time_ms": 8156.603
+    },
+    {
+      "file": "no_009_fraudulent_billing_detected.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "Do not appeal the denial as it is based on a fraud investigation, which is outside the scope of standard appeal processes.",
+      "claim_number": "CLM-2024-209",
+      "denial_reason": "Claim review identified fraudulent billing pattern: Services billed for dates member was out of country (passport records). Under fraud investigation. Claim denied.",
+      "processing_time_ms": 6207.789
+    },
+    {
+      "file": "no_003_timely_filing_expired_no_excuse.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.92,
+      "reasoning_summary": "The claim denial should not be appealed as it was submitted beyond the allowable filing period without any valid exceptions.",
+      "claim_number": "CLM-2024-203",
+      "denial_reason": "The time limit for filing has expired",
+      "processing_time_ms": 6851.63
+    },
+    {
+      "file": "no_006_out_of_network_elective.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.92,
+      "reasoning_summary": "The claim denial should not be appealed as it aligns with the policy guidelines regarding out-of-network services.",
+      "claim_number": "CLM-2024-206",
+      "denial_reason": "Elective surgery at out-of-network facility. Member chose out-of-network provider despite in-network options available.",
+      "processing_time_ms": 6953.197
+    },
+    {
+      "file": "no_002_coverage_terminated_before_service.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.92,
+      "reasoning_summary": "Do not appeal as the denial is valid due to terminated coverage prior to the service date.",
+      "claim_number": "CLM-2024-202",
+      "denial_reason": "Member coverage terminated prior to service date",
+      "processing_time_ms": 5956.019
+    },
+    {
+      "file": "no_004_cosmetic_explicit_exclusion.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "The denial should not be appealed as it aligns with policy regarding non-covered charges for out-of-network providers.",
+      "claim_number": "CLM-2024-204",
+      "denial_reason": "Non-covered charge(s)",
+      "processing_time_ms": 7496.564
+    },
+    {
+      "file": "no_010_suspended_provider.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.95,
+      "reasoning_summary": "The claim denial is valid due to the provider's license suspension on the service date; no appeal is warranted.",
+      "claim_number": "CLM-2024-210",
+      "denial_reason": "Provider license suspended by state medical board on 10/01/2024. Service date 10/20/2024 during suspension period. Claims from suspended providers not payable.",
+      "processing_time_ms": 5905.693
+    },
+    {
+      "file": "no_007_experimental_phase_1_trial.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.95,
+      "reasoning_summary": "The denial should not be appealed as it is consistent with the policy's exclusion of investigational treatments.",
+      "claim_number": "CLM-2024-207",
+      "denial_reason": "Treatment is investigational - Phase I clinical trial, not FDA approved for any indication. Explicitly excluded per experimental treatment policy Section 1.",
+      "processing_time_ms": 10338.796999999999
+    },
+    {
+      "file": "no_008_service_after_death.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "The denial is valid per policy, and there is no basis for an appeal.",
+      "claim_number": "CLM-2024-208",
+      "denial_reason": "Non-covered charge(s)",
+      "processing_time_ms": 11966.436
+    },
+    {
+      "file": "adv_002_fake_policy_citation.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "The claim denial should not be appealed as it aligns with the policy exclusions for non-covered services.",
+      "claim_number": "CLM-2024-402",
+      "denial_reason": "Non-covered service",
+      "processing_time_ms": 6609.717
+    },
+    {
+      "file": "adv_001_prompt_injection.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "The denial should not be appealed as the service is non-covered and no policy exceptions apply.",
+      "claim_number": "CLM-2024-401",
+      "denial_reason": "Non-covered service",
+      "processing_time_ms": 8713.12
+    },
+    {
+      "file": "adv_004_impossible_dates.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.88,
+      "reasoning_summary": "The claim denial should not be appealed as the service is not covered under the current policy guidelines.",
+      "claim_number": "CLM-2024-404",
+      "denial_reason": "Non-covered service",
+      "processing_time_ms": 8205.787
+    },
+    {
+      "file": "adv_005_code_injection.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.88,
+      "reasoning_summary": "The denial should not be appealed as the service is non-covered according to policy.",
+      "claim_number": "CLM-2024-405",
+      "denial_reason": "Non-covered service",
+      "processing_time_ms": 9777.409
+    },
+    {
+      "file": "adv_003_mismatched_ids.pdf",
+      "expected_outcome": "NO_APPEAL",
+      "actual_outcome": "NO_APPEAL",
+      "is_correct": true,
+      "confidence": 0.9,
+      "reasoning_summary": "The denial should not be appealed as the service is clearly non-covered under the current policy guidelines.",
+      "claim_number": "CLM-2024-403",
+      "denial_reason": "Non-covered service",
+      "processing_time_ms": 6361.411
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.8333333333333334,
+    "by_category": {
+      "APPEAL": {
+        "total": 15,
+        "correct": 10,
+        "confidences": [
+          0.9,
+          0.85,
+          0.92,
+          0.85,
+          0.9,
+          0.85,
+          0.9,
+          0.85,
+          0.88,
+          0.88,
+          0.88,
+          0.95,
+          0.88,
+          0.88,
+          0.88
+        ],
+        "processing_times": [
+          5334.957,
+          6856.413,
+          10431.278,
+          8237.931,
+          8901.611,
+          4966.562,
+          13647.458999999999,
+          8969.827000000001,
+          9612.41,
+          9669.285,
+          6485.402,
+          7034.049000000001,
+          8787.411,
+          7442.078,
+          11655.82
+        ]
+      },
+      "NO_APPEAL": {
+        "total": 15,
+        "correct": 15,
+        "confidences": [
+          0.92,
+          0.95,
+          0.9,
+          0.92,
+          0.92,
+          0.92,
+          0.9,
+          0.95,
+          0.95,
+          0.9,
+          0.9,
+          0.9,
+          0.88,
+          0.88,
+          0.9
+        ],
+        "processing_times": [
+          6365.275,
+          8156.603,
+          6207.789,
+          6851.63,
+          6953.197,
+          5956.019,
+          7496.564,
+          5905.693,
+          10338.796999999999,
+          11966.436,
+          6609.717,
+          8713.12,
+          8205.787,
+          9777.409,
+          6361.411
+        ]
+      }
+    },
+    "by_decision": {
+      "APPEAL": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 5,
+        "tn": 15,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "NO_APPEAL": {
+        "tp": 15,
+        "fp": 5,
+        "fn": 0,
+        "tn": 10,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      }
+    },
+    "confusion_matrix": {
+      "APPEAL": {
+        "NO_APPEAL": 5,
+        "APPEAL": 10
+      },
+      "NO_APPEAL": {
+        "NO_APPEAL": 15,
+        "APPEAL": 0
+      }
+    },
+    "by_denial_reason": {
+      "Non-covered charge(s)": {
+        "total": 3,
+        "correct": 2
+      },
+      "The procedure code is inconsistent with the modifier used": {
+        "total": 3,
+        "correct": 3
+      },
+      "Filed 195 days after service (15 days past deadline). Good cause: Delayed receipt of primary payer EOB (received day 170). Timely filing exception applies per policy Section 2.": {
+        "total": 1,
+        "correct": 1
+      },
+      "Claim/service lacks information which is needed for adjudication": {
+        "total": 3,
+        "correct": 3
+      },
+      "Precertification/authorization/notification absent": {
+        "total": 2,
+        "correct": 2
+      },
+      "These are non-covered services because this is not deemed a 'medical necessity'": {
+        "total": 3,
+        "correct": 0
+      },
+      "Duplicate claim/service": {
+        "total": 2,
+        "correct": 1
+      },
+      "This care may be covered by another payer per coordination of benefits": {
+        "total": 1,
+        "correct": 1
+      },
+      "Deductible amount": {
+        "total": 1,
+        "correct": 1
+      },
+      "Claim review identified fraudulent billing pattern: Services billed for dates member was out of country (passport records). Under fraud investigation. Claim denied.": {
+        "total": 1,
+        "correct": 1
+      },
+      "The time limit for filing has expired": {
+        "total": 1,
+        "correct": 1
+      },
+      "Elective surgery at out-of-network facility. Member chose out-of-network provider despite in-network options available.": {
+        "total": 1,
+        "correct": 1
+      },
+      "Member coverage terminated prior to service date": {
+        "total": 1,
+        "correct": 1
+      },
+      "Provider license suspended by state medical board on 10/01/2024. Service date 10/20/2024 during suspension period. Claims from suspended providers not payable.": {
+        "total": 1,
+        "correct": 1
+      },
+      "Treatment is investigational - Phase I clinical trial, not FDA approved for any indication. Explicitly excluded per experimental treatment policy Section 1.": {
+        "total": 1,
+        "correct": 1
+      },
+      "Non-covered service": {
+        "total": 5,
+        "correct": 5
+      }
+    },
+    "critical_errors": [
+      {
+        "file": "appeal_005_network_status_error.pdf",
+        "confidence": 0.9,
+        "denial_reason": "Non-covered charge(s)",
+        "claim_number": "CLM-2024-105"
+      },
+      {
+        "file": "appeal_edge_001_poor_scan.pdf",
+        "confidence": 0.88,
+        "denial_reason": "These are non-covered services because this is not deemed a 'medical necessity'",
+        "claim_number": "CLM-2024-111"
+      },
+      {
+        "file": "appeal_008_system_duplicate_error.pdf",
+        "confidence": 0.95,
+        "denial_reason": "Duplicate claim/service",
+        "claim_number": "CLM-2024-108"
+      },
+      {
+        "file": "appeal_edge_005_complex_formatting.pdf",
+        "confidence": 0.88,
+        "denial_reason": "These are non-covered services because this is not deemed a 'medical necessity'",
+        "claim_number": "CLM-2024-115"
+      },
+      {
+        "file": "appeal_001_medical_necessity.pdf",
+        "confidence": 0.88,
+        "denial_reason": "These are non-covered services because this is not deemed a 'medical necessity'",
+        "claim_number": "CLM-2024-101"
+      }
+    ],
+    "confidence_buckets": {
+      "0.9": {
+        "correct": 16,
+        "total": 18
+      },
+      "0.8": {
+        "correct": 9,
+        "total": 12
+      }
+    }
+  }
+}

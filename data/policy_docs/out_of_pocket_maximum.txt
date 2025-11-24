@@ -1,0 +1,72 @@
+HealthGuard Insurance Company
+Maximum Out-of-Pocket and Cost-Sharing Policy
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-OUT_OF_POCKET_MAXIMUM-2024
+
+======================================================================
+
+**OUT-OF-POCKET MAXIMUM POLICY PER ACA REQUIREMENTS**
+
+**SECTION 1 - ACA OUT-OF-POCKET MAXIMUMS (2024):**
+- **Individual Coverage:** The maximum out-of-pocket (OOP) expense is $9,450.
+- **Family Coverage:** The maximum OOP expense is $18,900.
+- These amounts are subject to annual adjustments based on cost-of-living changes.
+
+Once the OOP maximum is reached, the plan covers 100% of covered services for the remainder of the plan year.
+
+**SECTION 2 - EXPENSES THAT COUNT TOWARD OOP MAX:**
+- Deductible payments
+- Copayments for covered services
+- Coinsurance amounts
+- Only in-network cost-sharing expenses
+
+**SECTION 3 - EXPENSES THAT DO NOT COUNT TOWARD OOP MAX:**
+- Monthly premiums
+- Out-of-network cost-sharing (a separate OOP maximum may apply)
+- Services not covered by the plan
+- Balance billing from out-of-network providers
+- Costs that exceed reasonable and customary charges
+
+**SECTION 4 - FAMILY OOP MAXIMUM:**
+- **Embedded Individual Maximum:** $9,450 per family member.
+- **Family Aggregate Maximum:** $18,900 for the entire family.
+  - Once any individual within the family reaches the $9,450 OOP maximum, the plan will cover 100% of covered services for that individual.
+  - Once the entire family reaches the $18,900 OOP maximum, the plan will cover 100% of covered services for all family members.
+
+**SECTION 5 - PLAN YEAR RESET:**
+- The OOP maximum resets on the plan renewal date, typically January 1.
+- Expenses do not carry over between plan years.
+- A new deductible and OOP accumulation begins with each plan year.
+
+**SECTION 6 - DEDUCTIBLE VS OUT-OF-POCKET MAX:**
+- **Deductible:** The amount paid out-of-pocket before the plan begins cost-sharing.
+- **Out-of-Pocket Maximum:** Includes the deductible plus any copays and coinsurance.
+
+*Example:* For a plan with a $2,000 deductible and a $6,000 OOP maximum:
+  - You pay the first $2,000 (deductible).
+  - Then, you pay copays and coinsurance until you reach a total of $6,000.
+  - After reaching $6,000, the plan pays 100% of covered services.
+
+**SECTION 7 - TRACKING RECOMMENDATIONS AND EOB READING GUIDANCE:**
+- **Tracking Recommendations:**
+  - Regularly review your health plan statements and keep track of your deductible and OOP expenses.
+  - Utilize online tools or apps provided by your insurer to monitor your spending and progress toward reaching your OOP maximum.
+  - Keep a personal log or spreadsheet of all medical expenses, including dates, providers, and amounts paid.
+
+- **Explanation of Benefits (EOB) Reading Guidance:**
+  - Understand that an EOB is not a bill but a statement from your insurer explaining what costs are covered for medical services you received.
+  - Carefully review each EOB for accuracy, ensuring that the services listed match those you received.
+  - Check the amounts applied toward your deductible and OOP maximum to ensure they align with your records.
+  - Contact your insurer if you notice any discrepancies or have questions about the coverage or charges listed on the EOB.
+
+By following these guidelines, you'll be better equipped to manage your healthcare expenses and maximize the benefits of your health plan according to ACA requirements.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

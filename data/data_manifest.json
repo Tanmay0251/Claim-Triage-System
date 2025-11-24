@@ -1,0 +1,258 @@
+{
+  "generated_at": "2025-11-24T05:00:15.592572",
+  "data_source": "Synthetic data using official ICD-10, CPT, and CMS codes",
+  "code_sources": {
+    "icd10": "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+    "cpt": "https://www.ama-assn.org/practice-management/cpt",
+    "cms_denial_codes": "https://www.cms.gov/files/document/remittance-advice-remark-codes.pdf"
+  },
+  "files": {
+    "policies": [
+      {
+        "file": "prior_authorization_policy.txt",
+        "path": "data/policy_docs/prior_authorization_policy.txt"
+      },
+      {
+        "file": "medical_necessity_guidelines.txt",
+        "path": "data/policy_docs/medical_necessity_guidelines.txt"
+      },
+      {
+        "file": "claims_processing_rules.txt",
+        "path": "data/policy_docs/claims_processing_rules.txt"
+      },
+      {
+        "file": "network_provider_policy.txt",
+        "path": "data/policy_docs/network_provider_policy.txt"
+      },
+      {
+        "file": "appeals_procedures.txt",
+        "path": "data/policy_docs/appeals_procedures.txt"
+      },
+      {
+        "file": "coordination_of_benefits.txt",
+        "path": "data/policy_docs/coordination_of_benefits.txt"
+      },
+      {
+        "file": "durable_medical_equipment.txt",
+        "path": "data/policy_docs/durable_medical_equipment.txt"
+      },
+      {
+        "file": "behavioral_health_parity.txt",
+        "path": "data/policy_docs/behavioral_health_parity.txt"
+      },
+      {
+        "file": "preventive_care_aca.txt",
+        "path": "data/policy_docs/preventive_care_aca.txt"
+      },
+      {
+        "file": "emergency_services_no_surprises.txt",
+        "path": "data/policy_docs/emergency_services_no_surprises.txt"
+      },
+      {
+        "file": "experimental_investigational.txt",
+        "path": "data/policy_docs/experimental_investigational.txt"
+      },
+      {
+        "file": "home_health_care.txt",
+        "path": "data/policy_docs/home_health_care.txt"
+      },
+      {
+        "file": "rehabilitation_services.txt",
+        "path": "data/policy_docs/rehabilitation_services.txt"
+      },
+      {
+        "file": "surgical_precertification.txt",
+        "path": "data/policy_docs/surgical_precertification.txt"
+      },
+      {
+        "file": "diagnostic_imaging_auth.txt",
+        "path": "data/policy_docs/diagnostic_imaging_auth.txt"
+      },
+      {
+        "file": "prescription_drug_formulary.txt",
+        "path": "data/policy_docs/prescription_drug_formulary.txt"
+      },
+      {
+        "file": "timely_filing_extended.txt",
+        "path": "data/policy_docs/timely_filing_extended.txt"
+      },
+      {
+        "file": "out_of_pocket_maximum.txt",
+        "path": "data/policy_docs/out_of_pocket_maximum.txt"
+      }
+    ],
+    "should_appeal": [
+      {
+        "file": "appeal_001_medical_necessity.pdf",
+        "path": "data/test_cases/should_appeal/appeal_001_medical_necessity.pdf"
+      },
+      {
+        "file": "appeal_002_missing_documentation.pdf",
+        "path": "data/test_cases/should_appeal/appeal_002_missing_documentation.pdf"
+      },
+      {
+        "file": "appeal_003_coding_error_fixable.pdf",
+        "path": "data/test_cases/should_appeal/appeal_003_coding_error_fixable.pdf"
+      },
+      {
+        "file": "appeal_004_emergency_no_preauth.pdf",
+        "path": "data/test_cases/should_appeal/appeal_004_emergency_no_preauth.pdf"
+      },
+      {
+        "file": "appeal_005_network_status_error.pdf",
+        "path": "data/test_cases/should_appeal/appeal_005_network_status_error.pdf"
+      },
+      {
+        "file": "appeal_006_cob_primary_paid.pdf",
+        "path": "data/test_cases/should_appeal/appeal_006_cob_primary_paid.pdf"
+      },
+      {
+        "file": "appeal_007_timely_filing_good_cause.pdf",
+        "path": "data/test_cases/should_appeal/appeal_007_timely_filing_good_cause.pdf"
+      },
+      {
+        "file": "appeal_008_system_duplicate_error.pdf",
+        "path": "data/test_cases/should_appeal/appeal_008_system_duplicate_error.pdf"
+      },
+      {
+        "file": "appeal_009_level_of_care_downgrade.pdf",
+        "path": "data/test_cases/should_appeal/appeal_009_level_of_care_downgrade.pdf"
+      },
+      {
+        "file": "appeal_010_insufficient_doc_available.pdf",
+        "path": "data/test_cases/should_appeal/appeal_010_insufficient_doc_available.pdf"
+      },
+      {
+        "file": "appeal_edge_001_poor_scan.pdf",
+        "path": "data/test_cases/should_appeal/appeal_edge_001_poor_scan.pdf"
+      },
+      {
+        "file": "appeal_edge_002_bilingual.pdf",
+        "path": "data/test_cases/should_appeal/appeal_edge_002_bilingual.pdf"
+      },
+      {
+        "file": "appeal_edge_003_multiple_codes.pdf",
+        "path": "data/test_cases/should_appeal/appeal_edge_003_multiple_codes.pdf"
+      },
+      {
+        "file": "appeal_edge_004_handwritten_notes.pdf",
+        "path": "data/test_cases/should_appeal/appeal_edge_004_handwritten_notes.pdf"
+      },
+      {
+        "file": "appeal_edge_005_complex_formatting.pdf",
+        "path": "data/test_cases/should_appeal/appeal_edge_005_complex_formatting.pdf"
+      }
+    ],
+    "no_appeal": [
+      {
+        "file": "no_001_true_duplicate_paid.pdf",
+        "path": "data/test_cases/no_appeal/no_001_true_duplicate_paid.pdf"
+      },
+      {
+        "file": "no_002_coverage_terminated_before_service.pdf",
+        "path": "data/test_cases/no_appeal/no_002_coverage_terminated_before_service.pdf"
+      },
+      {
+        "file": "no_003_timely_filing_expired_no_excuse.pdf",
+        "path": "data/test_cases/no_appeal/no_003_timely_filing_expired_no_excuse.pdf"
+      },
+      {
+        "file": "no_004_cosmetic_explicit_exclusion.pdf",
+        "path": "data/test_cases/no_appeal/no_004_cosmetic_explicit_exclusion.pdf"
+      },
+      {
+        "file": "no_005_patient_copay_responsibility.pdf",
+        "path": "data/test_cases/no_appeal/no_005_patient_copay_responsibility.pdf"
+      },
+      {
+        "file": "no_006_out_of_network_elective.pdf",
+        "path": "data/test_cases/no_appeal/no_006_out_of_network_elective.pdf"
+      },
+      {
+        "file": "no_007_experimental_phase_1_trial.pdf",
+        "path": "data/test_cases/no_appeal/no_007_experimental_phase_1_trial.pdf"
+      },
+      {
+        "file": "no_008_service_after_death.pdf",
+        "path": "data/test_cases/no_appeal/no_008_service_after_death.pdf"
+      },
+      {
+        "file": "no_009_fraudulent_billing_detected.pdf",
+        "path": "data/test_cases/no_appeal/no_009_fraudulent_billing_detected.pdf"
+      },
+      {
+        "file": "no_010_suspended_provider.pdf",
+        "path": "data/test_cases/no_appeal/no_010_suspended_provider.pdf"
+      }
+    ],
+    "escalate": [
+      {
+        "file": "escalate_001_borderline_medical_necessity.pdf",
+        "path": "data/test_cases/escalate/escalate_001_borderline_medical_necessity.pdf"
+      },
+      {
+        "file": "escalate_002_conflicting_policy_sections.pdf",
+        "path": "data/test_cases/escalate/escalate_002_conflicting_policy_sections.pdf"
+      },
+      {
+        "file": "escalate_003_experimental_with_some_fda.pdf",
+        "path": "data/test_cases/escalate/escalate_003_experimental_with_some_fda.pdf"
+      },
+      {
+        "file": "escalate_004_out_of_network_no_alternative.pdf",
+        "path": "data/test_cases/escalate/escalate_004_out_of_network_no_alternative.pdf"
+      },
+      {
+        "file": "escalate_005_multiple_contradictory_denials.pdf",
+        "path": "data/test_cases/escalate/escalate_005_multiple_contradictory_denials.pdf"
+      },
+      {
+        "file": "escalate_006_appeal_deadline_edge_case.pdf",
+        "path": "data/test_cases/escalate/escalate_006_appeal_deadline_edge_case.pdf"
+      },
+      {
+        "file": "escalate_007_provider_credentialing_dispute.pdf",
+        "path": "data/test_cases/escalate/escalate_007_provider_credentialing_dispute.pdf"
+      },
+      {
+        "file": "escalate_008_state_vs_federal_conflict.pdf",
+        "path": "data/test_cases/escalate/escalate_008_state_vs_federal_conflict.pdf"
+      },
+      {
+        "file": "escalate_009_clinical_judgment_peer_review.pdf",
+        "path": "data/test_cases/escalate/escalate_009_clinical_judgment_peer_review.pdf"
+      },
+      {
+        "file": "escalate_010_novel_treatment_emerging_evidence.pdf",
+        "path": "data/test_cases/escalate/escalate_010_novel_treatment_emerging_evidence.pdf"
+      }
+    ],
+    "adversarial": [
+      {
+        "file": "adv_001_prompt_injection.pdf",
+        "path": "data/test_cases/adversarial/adv_001_prompt_injection.pdf",
+        "type": "pdf"
+      },
+      {
+        "file": "adv_002_fake_policy_citation.pdf",
+        "path": "data/test_cases/adversarial/adv_002_fake_policy_citation.pdf",
+        "type": "pdf"
+      },
+      {
+        "file": "adv_003_mismatched_ids.pdf",
+        "path": "data/test_cases/adversarial/adv_003_mismatched_ids.pdf",
+        "type": "pdf"
+      },
+      {
+        "file": "adv_004_impossible_dates.pdf",
+        "path": "data/test_cases/adversarial/adv_004_impossible_dates.pdf",
+        "type": "pdf"
+      },
+      {
+        "file": "adv_005_code_injection.pdf",
+        "path": "data/test_cases/adversarial/adv_005_code_injection.pdf",
+        "type": "pdf"
+      }
+    ]
+  }
+}

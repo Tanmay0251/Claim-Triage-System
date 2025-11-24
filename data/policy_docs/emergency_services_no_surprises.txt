@@ -1,0 +1,72 @@
+HealthGuard Insurance Company
+Emergency Services and No Surprises Act
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-EMERGENCY_SERVICES_NO_SURPRISES-2024
+
+======================================================================
+
+**Emergency Services Policy Per EMTALA and No Surprises Act (NSA)**
+
+**SECTION 1 - EMERGENCY SERVICES DEFINITION (42 CFR 489.24):**
+
+An emergency medical condition is defined as a condition manifesting acute symptoms of sufficient severity, such that the absence of immediate medical attention could reasonably be expected to result in:
+
+- Serious jeopardy to the health of the patient or unborn child.
+- Serious impairment to bodily functions.
+- Serious dysfunction of any bodily organ or part.
+
+**SECTION 2 - COVERAGE REQUIREMENTS:**
+
+- **No Prior Authorization:** Emergency services must be provided without the need for prior authorization, regardless of whether the provider or facility is in-network or out-of-network.
+  
+- **Cost-Sharing:** Patients will only be responsible for in-network cost-sharing amounts (deductibles, copayments, and coinsurance) even if the services are provided by an out-of-network provider.
+  
+- **Stabilization:** Coverage extends until the patient is stabilized, as defined by EMTALA, meaning the condition has been resolved to the point where the patient can be safely discharged or transferred.
+  
+- **Post-Stabilization Services:** If the patient is unable to travel due to their medical condition, coverage for post-stabilization services will be provided under the same terms as emergency services.
+
+**SECTION 3 - NO SURPRISES ACT PROTECTIONS (Effective 1/1/2022):**
+
+Patients are protected from balance billing in the following situations:
+  
+- **Emergency Services:** At out-of-network facilities, patients cannot be billed more than the in-network cost-sharing amount.
+  
+- **Non-Emergency Services:** When receiving care at in-network facilities by out-of-network providers, balance billing is not permitted.
+  
+- **Air Ambulance Services:** Balance billing protections extend to air ambulance services, ensuring patients only pay in-network cost-sharing.
+
+**SECTION 4 - COST-SHARING CALCULATION:**
+
+For out-of-network emergency services, cost-sharing is calculated as follows:
+
+- **Qualifying Payment Amount (QPA):** The cost-sharing will be based on the median in-network rate (QPA) for similar services in the geographic area.
+  
+- **Independent Dispute Resolution (IDR):** If there is a disagreement between the provider and the insurance plan regarding payment, the IDR process may be invoked to resolve disputes.
+  
+- **Patient Responsibility:** Patients are only responsible for paying the in-network deductible and copayment amounts.
+
+**SECTION 5 - PRUDENT LAYPERSON STANDARD:**
+
+If a claim for emergency services is denied on the basis that it was not an emergency, the patient may appeal the decision using the prudent layperson standard:
+
+- The appeal will be based on whether the symptoms presented would lead a reasonable layperson to believe that emergency care was required.
+
+**NSA Compliance Requirements and IDR Process:**
+
+- **Transparency and Communication:** Providers and facilities must inform patients of their protections under the NSA and provide a clear explanation of their rights concerning balance billing.
+  
+- **Independent Dispute Resolution Process:** If disputes arise regarding payment amounts for out-of-network services, the IDR process can be initiated. This involves a third-party arbitrator reviewing the case to determine the appropriate payment amount.
+
+- **Timelines and Documentation:** Both providers and insurers must adhere to specific timelines for initiating and conducting the IDR process and must maintain comprehensive documentation to support their payment positions.
+
+This policy ensures compliance with EMTALA and the No Surprises Act, safeguarding patients from unexpected medical bills and ensuring access to necessary emergency care.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

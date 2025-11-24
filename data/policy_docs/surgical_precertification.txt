@@ -1,0 +1,75 @@
+HealthGuard Insurance Company
+Surgical Pre-certification Requirements
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-SURGICAL_PRECERTIFICATION-2024
+
+======================================================================
+
+**Surgical Pre-Certification Policy**
+
+**SECTION 1 - PROCEDURES REQUIRING PRIOR AUTHORIZATION:**
+Prior authorization is mandatory for all inpatient surgeries and select outpatient procedures. The following categories of procedures require pre-certification:
+
+- **Spinal Procedures:** Includes fusion and laminectomy. Relevant CPT codes: 22551-22899, 63001-63091.
+  
+- **Joint Replacement:** Includes hip and knee replacements. Relevant CPT codes: 27130 for total hip replacement, 27447 for total knee replacement.
+  
+- **Bariatric Surgery:** Applicable for patients with BMI ≥40, or BMI ≥35 with a comorbidity. Relevant CPT codes: 43644, 43645.
+  
+- **Cardiac Procedures:** Includes coronary artery bypass grafting (CABG), valve replacement, and angioplasty.
+  
+- **Organ Transplant Evaluation and Surgery:** Comprehensive pre-certification required for evaluation and surgical intervention.
+  
+- **Reconstructive Surgery:** Pre-certification required if hospitalization is necessary.
+
+**SECTION 2 - PRIOR AUTHORIZATION SUBMISSION:**
+To obtain prior authorization, the following documentation must be submitted:
+
+- **History and Physical (H&P):** Detailed report from the surgeon outlining the patient’s condition.
+  
+- **Diagnostic Test Results:** Inclusive of imaging, cardiac studies, and laboratory tests relevant to the procedure.
+  
+- **Conservative Treatment Documentation:** Evidence of a minimum of 6 weeks of conservative treatment, particularly for spinal surgery.
+  
+- **Psychological Evaluation:** Required for bariatric surgery to assess patient readiness and psychological health.
+  
+- **Second Surgical Opinion:** Required for certain high-cost procedures to validate the necessity and appropriateness of the surgery.
+
+**SECTION 3 - EMERGENCY SURGERY EXCEPTION:**
+Pre-authorization is not required for emergent or urgent surgeries. However, a retrospective review must be conducted within 48 hours of patient admission. Required documentation includes:
+
+- **Emergency Room Documentation:** Detailed notes from the ER visit leading to admission.
+  
+- **Admission Notes:** Clearly indicating the emergent nature of the condition necessitating surgery.
+  
+- **Surgical Operative Report:** A comprehensive report detailing the surgery performed.
+
+**SECTION 4 - DENIAL AND APPEALS:**
+Pre-certification may be denied for the following reasons:
+
+- **Lack of Conservative Treatment Trial:** Failure to demonstrate a trial of non-surgical treatment where applicable.
+  
+- **Insufficient Medical Necessity Documentation:** Inadequate documentation to justify the medical necessity of the procedure.
+  
+- **Experimental Procedure:** The procedure is considered experimental and not covered under current guidelines.
+  
+- **Cosmetic Surgery:** Procedures deemed cosmetic without evidence of functional impairment.
+
+In the case of denial, an appeal can be filed with additional supporting documentation addressing the specific reason(s) for denial. Appeals should be submitted within the time frame specified in the initial denial notice.
+
+**Additional Pre-Cert Requirements for High-Cost Procedures:**
+- Detailed cost analysis and justification.
+- Comprehensive risk assessment and potential benefit evaluation.
+- Coordination with financial services for coverage verification and patient financial responsibility discussion.
+
+This policy ensures that necessary surgical procedures are carried out with appropriate oversight and documentation, improving patient care outcomes and managing healthcare costs effectively.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

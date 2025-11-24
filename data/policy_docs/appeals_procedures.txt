@@ -1,0 +1,64 @@
+HealthGuard Insurance Company
+Appeals and Grievances Process
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-APPEALS_PROCEDURES-2024
+
+======================================================================
+
+# Appeals Process Guide Following CMS Appeals Guidelines
+
+This guide outlines the process for filing appeals following the Centers for Medicare & Medicaid Services (CMS) guidelines. It details the steps involved at each level of appeal, documentation requirements, and timelines for decision-making.
+
+## Level 1 - Internal Appeal (First Level)
+
+### Timeline
+- **Filing Deadline:** Must be filed within 60 calendar days from the date on the denial notice.
+- **Decision Timeline:** A decision will be rendered within 30 calendar days of receiving the appeal. For urgent cases, a decision will be made within 72 hours.
+
+### Requirements
+When filing a Level 1 appeal, ensure the following:
+- **Original Denial Reference Number**: Include the reference number from the denial notice.
+- **Explanation of Disagreement**: Provide a detailed explanation of why you disagree with the denial.
+- **Supporting Documentation**: Attach any relevant medical records, policy citations, and other supporting documents.
+- **Reviewer**: The appeal will be reviewed by qualified personnel who were not involved in the initial denial decision.
+
+## Level 2 - Internal Appeal (Second Level)
+
+### Timeline
+- **Filing Deadline:** Must be filed within 30 calendar days following a Level 1 denial.
+- **Decision Timeline:** A decision will be rendered within 30 calendar days of receiving the appeal. For urgent cases, a decision will be made within 72 hours.
+
+### Reviewer
+- The appeal will be reviewed by a senior medical director or a peer review physician who was not involved in the initial or first-level decision.
+
+## External Review
+
+If internal appeals are exhausted, you may request an external review as permitted by state regulations and the Affordable Care Act provisions for qualified health plans.
+
+## Required Documentation for Appeals
+
+When submitting any appeal, ensure the following documentation is included:
+- **Copy of Original Denial Letter**: Include a complete copy with the claim number.
+- **Written Explanation**: Provide a detailed written explanation of why the denial should be overturned.
+- **Medical Records**: Submit records supporting the medical necessity of the services.
+- **Policy References**: Include references to policy documents that demonstrate coverage.
+- **Provider Statement**: For clinical denials, include a statement from the provider indicating clinical necessity.
+
+## Expedited Appeals
+
+Expedited appeals are available when a delay in the appeal process could seriously jeopardize the life or health of the individual. 
+
+### Timeline for Expedited Appeals
+- A decision is required within 72 hours of the expedited appeal request.
+
+By following these guidelines, you can ensure that your appeal is processed efficiently and effectively. Be sure to adhere to all specified timelines and provide comprehensive documentation to support your case.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

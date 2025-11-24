@@ -1,0 +1,94 @@
+HealthGuard Insurance Company
+Preventive Care Services - ACA Mandated
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-PREVENTIVE_CARE_ACA-2024
+
+======================================================================
+
+**Preventive Care Policy under Affordable Care Act Section 2713**
+
+---
+
+**SECTION 1 - ZERO COST-SHARING PREVENTIVE SERVICES:**
+
+Under Section 2713 of the Affordable Care Act (ACA), certain preventive services are covered without cost-sharing when provided by in-network providers. These services are recommended by the U.S. Preventive Services Task Force (USPSTF) with a Grade A or B, indicating high to moderate certainty of substantial to moderate net benefit. The following services are covered at 100%, meaning no deductible, copay, or coinsurance applies:
+
+- **Annual Wellness Visits:**
+  - Initial and subsequent annual wellness visits are covered (CPT codes G0438, G0439).
+
+- **Cancer Screenings:**
+  - **Mammography:** Covered annually for women aged 40 and older.
+  - **Colonoscopy:** Covered starting at age 45.
+  - **Pap Smear:** Covered every 3 years for women aged 21 to 65.
+
+- **Cardiovascular Screenings:**
+  - Blood pressure screening for all adults.
+  - Cholesterol screening for adults per USPSTF guidelines.
+
+- **Diabetes Screening:**
+  - Covered for adults with sustained blood pressure greater than 135/80 mm Hg.
+
+- **Immunizations per CDC Schedule:**
+  - Includes seasonal flu, pneumonia, shingles, and COVID-19 vaccines.
+
+**SECTION 2 - WOMEN'S PREVENTIVE SERVICES:**
+
+The Health Resources and Services Administration (HRSA) mandates the following women's preventive services to be covered at 100%:
+
+- **Well-Woman Annual Visit:**
+  - Comprehensive preventive visit to obtain recommended preventive services.
+
+- **Contraceptive Methods and Counseling:**
+  - All FDA-approved contraceptive methods, sterilization procedures, and patient education and counseling.
+
+- **Breastfeeding Support and Supplies:**
+  - Coverage includes breastfeeding support, counseling, and supplies like breast pumps.
+
+- **Prenatal Care and Screening:**
+  - Comprehensive coverage for prenatal care services and screenings.
+
+**SECTION 3 - PEDIATRIC PREVENTIVE SERVICES:**
+
+Services for children are covered according to the Bright Futures guidelines, endorsed by HRSA, at 100% coverage:
+
+- **Well-Child Visits:**
+  - Includes preventive care visits for children (CPT codes 99381-99385, 99391-99395).
+
+- **Developmental Screening:**
+  - Screenings at 9, 18, and 24/30 months to assess developmental milestones.
+
+- **Vision and Hearing Screening:**
+  - Routine screenings as recommended for age-appropriate assessment.
+
+- **Immunizations per CDC Schedule:**
+  - All recommended vaccines for children and adolescents are covered.
+
+**SECTION 4 - LIMITATIONS:**
+
+- **In-Network Providers:**
+  - These services must be performed by in-network providers to qualify for zero cost-sharing.
+
+- **Preventive vs. Diagnostic:**
+  - Services must be rendered as preventive care, not as part of diagnostic follow-up, to qualify for zero cost-sharing.
+
+- **Frequency Limits:**
+  - Coverage is subject to frequency limits as per USPSTF and HRSA recommendations.
+
+**References:**
+
+- **ACA Section 2713:** Mandates coverage for preventive services without cost-sharing.
+- **USPSTF Grade Definitions:**
+  - **Grade A:** High certainty that the net benefit is substantial.
+  - **Grade B:** High certainty that the net benefit is moderate or moderate certainty that the net benefit is moderate to substantial.
+
+This policy ensures compliance with ACA Section 2713, promoting preventive care and reducing barriers to accessing essential health services.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

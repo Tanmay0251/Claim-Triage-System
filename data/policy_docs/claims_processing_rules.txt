@@ -1,0 +1,57 @@
+HealthGuard Insurance Company
+Claims Processing Manual
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-CLAIMS_PROCESSING_RULES-2024
+
+======================================================================
+
+**CHAPTER 1 - TIMELY FILING REQUIREMENTS**
+
+**1.1 Standard Filing Deadline**
+The standard filing deadline for submitting claims is 180 calendar days from the date of service. Claims submitted beyond this period will be automatically denied unless exceptions apply.
+
+**1.2 Extended Filing Deadline for Coordination of Benefits**
+In cases where coordination of benefits is required, the filing deadline is extended to 365 calendar days from the date of service. Documentation supporting the need for coordination of benefits must accompany the claim.
+
+**1.3 Late Claims**
+Claims submitted after the applicable deadline will be denied with reason code CO-29, indicating a late submission. Exceptions may be considered if good cause is shown, in accordance with CMS guidelines.
+
+**CHAPTER 2 - DUPLICATE CLAIM DETECTION**
+
+**2.1 Duplicate Claim Criteria**
+A claim is considered a duplicate if all of the following elements match an existing processed claim:
+- Patient identifier (Member ID)
+- Date of service
+- CPT/HCPCS procedure code
+- Rendering provider NPI
+
+**2.2 Denial of Duplicate Claims**
+Duplicate claims will be denied with reason code CO-18. Providers are advised to review previously processed claims to prevent duplicate submissions.
+
+**CHAPTER 3 - CPT/ICD-10 CODE VALIDATION**
+
+**3.1 Medical Necessity**
+The primary diagnosis code must support the medical necessity of the procedure performed. Claims that fail to demonstrate medical necessity will be denied.
+
+**3.2 Procedure Code Validity**
+The procedure code must be valid for the date of service. Claims containing invalid procedure codes will be denied.
+
+**3.3 Modifier Appropriateness**
+Modifiers used must be appropriate for the procedure code and the place of service. Claims with inappropriate or incorrect modifiers will be denied with reason code CO-4.
+
+**CHAPTER 4 - RESUBMISSION PROCEDURES**
+
+**4.1 Corrected Claims Resubmission**
+Providers may resubmit corrected claims within 60 days of the initial denial. Resubmissions must include a notation "Corrected Claim" along with the original claim number for accurate processing.
+
+These guidelines are intended to streamline the claims process and ensure compliance with CMS standards. Providers are encouraged to consult the full CMS Claims Processing Manual for comprehensive policies and procedures.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024

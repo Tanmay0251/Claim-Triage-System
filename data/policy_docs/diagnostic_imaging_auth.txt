@@ -1,0 +1,66 @@
+HealthGuard Insurance Company
+Diagnostic Imaging Authorization Policy
+Effective Date: January 1, 2024
+Version: 2024.1
+Document ID: HG-DIAGNOSTIC_IMAGING_AUTH-2024
+
+======================================================================
+
+**Advanced Imaging Authorization Policy**
+
+**SECTION 1 - IMAGING REQUIRING PRIOR AUTHORIZATION:**
+
+In accordance with the Protecting Access to Medicare Act (PAMA), the following advanced imaging modalities require pre-authorization:
+
+- **Magnetic Resonance Imaging (MRI):** All anatomical sites (CPT 70336-77084)
+- **Computed Tomography (CT):** All anatomical sites (CPT 70450-74178)
+- **Positron Emission Tomography (PET) Scans:** For oncology and cardiac uses (CPT 78608-78816)
+- **Nuclear Medicine Imaging:** All procedures (CPT 78000-79999)
+
+**SECTION 2 - AUTHORIZATION CRITERIA:**
+
+Authorization for imaging is granted under the following conditions:
+
+- The imaging request meets the Appropriate Use Criteria (AUC) as determined through clinical decision support tools.
+- A documented trial of conservative treatment is completed, including 6 weeks of physical therapy for musculoskeletal (MSK) conditions.
+- Presence of red flag symptoms such as trauma, progressive neurological deficits, or suspected malignancy.
+- Follow-up imaging is deemed clinically necessary according to established medical guidelines.
+
+**SECTION 3 - EXEMPTIONS FROM PRIOR AUTHORIZATION:**
+
+No authorization is required in the following situations:
+
+- Imaging performed within 24 hours of an Emergency Department (ED) admission or inpatient admission.
+- Stat imaging orders for acute medical conditions.
+- Follow-up imaging for known malignancy, as specified in the patient's treatment plan.
+- Imaging for pregnant patients with suspected ectopic pregnancy or complications.
+
+**SECTION 4 - CONSERVATIVE TREATMENT REQUIREMENTS:**
+
+For musculoskeletal (MSK) imaging of the spine or joints, documentation must show:
+
+- A minimum of 6 physical therapy sessions over a 6-week period.
+- Appropriate medication management, including the use of NSAIDs and analgesics.
+- Implementation of activity modification and a home exercise program.
+
+**SECTION 5 - REPEAT/COMPARISON IMAGING:**
+
+Repeat imaging within 90 days requires specific justification, which may include:
+
+- Changes in the patient’s clinical presentation.
+- New symptoms or progression of existing symptoms.
+- Imaging required for pre-surgical planning.
+- Monitoring treatment efficacy per oncology protocols.
+
+**Compliance with PAMA and AUC Scoring:**
+
+All imaging requests must comply with PAMA requirements. The use of clinical decision support tools to determine AUC is mandatory, and AUC scoring should be included in the imaging request documentation to ensure adherence to the prescribed standards.
+
+======================================================================
+
+This document is based on CMS guidelines and federal regulations including
+42 CFR Parts 405, 410, 411, and the Affordable Care Act provisions.
+
+For questions, contact Provider Services: 1-800-HEALTH-1
+Website: www.healthguard-insurance.com
+Document Control: Rev. 2024.1 | Last Updated: January 1, 2024
